@@ -12,7 +12,7 @@
     }
   },
   "bin": {
-    "darija-translit": "./dist/cli.js"
+    "darija-translit": "dist/cli.js"
   },
   "files": [
     "dist"
