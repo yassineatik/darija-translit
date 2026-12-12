@@ -1,0 +1,52 @@
+{
+  "name": "darija-translit",
+  "version": "0.1.0",
+  "description": "Convert Moroccan Darija between Arabizi (3lach, wach, ch7al) and Arabic script. Zero dependencies. Node, Deno, Bun and the browser.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "darija-translit": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "darija",
+    "arabizi",
+    "moroccan",
+    "morocco",
+    "arabic",
+    "transliteration",
+    "franco-arabic",
+    "chat-alphabet",
+    "nlp"
+  ],
+  "author": "Yassine Atik",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yassineatik/darija-translit.git"
+  },
+  "homepage": "https://github.com/yassineatik/darija-translit#readme",
+  "bugs": "https://github.com/yassineatik/darija-translit/issues",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
